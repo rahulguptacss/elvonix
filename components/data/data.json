@@ -1,0 +1,588 @@
+{
+  "common": {
+    "Header": {
+      "logo_text": "ELVONIX",
+      "logo": "/logo/logo.png",
+      "status_badge": "24/7 IT Solutions Active",
+      "phone_label": "Support Hotline",
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Faq",
+          "href": "#faq"
+        }
+      ],
+      "button_text": "Schedule a Call",
+      "button_href": "#contact",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000"
+    },
+    "Footer": {
+      "logo_text": "ELVONIX",
+      "logo": "/logo/logo-w.png",
+      "description": "Delivering innovative and reliable IT solutions tailored to accelerate business transformation and ensure uninterrupted growth.",
+      "quick_links_title": "Quick Links",
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Faq",
+          "href": "#faq"
+        },
+        {
+          "name": "Contact Us",
+          "href": "#contact"
+        }
+      ],
+      "contact_title": "Contact Info",
+      "address": "123 Education Lane, New York, NY 10001",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "hours": "Mon - Fri: 9:00 AM - 6:00 PM EST",
+      "status_badge": "24/7 Enterprise Monitoring Active",
+      "badges": [
+        {
+          "label": "ISO 27001 Certified"
+        },
+        {
+          "label": "SOC 2 Type II"
+        },
+        {
+          "label": "99.99% Uptime SLA"
+        }
+      ],
+      "socials": [
+        {
+          "name": "LinkedIn",
+          "href": "#",
+          "icon": "linkedin"
+        },
+        {
+          "name": "Twitter",
+          "href": "#",
+          "icon": "twitter"
+        },
+        {
+          "name": "Facebook",
+          "href": "#",
+          "icon": "facebook"
+        },
+        {
+          "name": "Instagram",
+          "href": "#",
+          "icon": "instagram"
+        }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by Lestow"
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
+  },
+  "categories": {
+    "ITSolutions": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "ELVONIX | Creating a Better Tech Solutions",
+                "description": "Empowering businesses with modern and innovative technology to help you grow. Comprehensive IT services, cloud solutions, and enterprise tech."
+              },
+              "components": [
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "WhyChooseSection",
+                  "component": "WhyChooseUs"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                },
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "— OPTIMIZE IT SYSTEMS —",
+              "title_start": "Creating a Better",
+              "title_highlight": "Tech Solutions",
+              "description": "Empowering businesses with modern and innovative technology to help you grow.",
+              "primary_button_text": "Get Started",
+              "primary_button_href": "#contact",
+              "secondary_button_text": "Explore Services",
+              "secondary_button_href": "#services",
+              "image": "/img/hero-team.webp",
+              "stats": [
+                {
+                  "value": "99.9%",
+                  "label": "System Uptime"
+                },
+                {
+                  "value": "500+",
+                  "label": "Projects Delivered"
+                },
+                {
+                  "value": "24/7",
+                  "label": "Expert Monitoring"
+                }
+              ],
+              "floating_badge": {
+                "title": "Enterprise Ready",
+                "subtitle": "Certified IT Architects"
+              },
+              "experience_badge": {
+                "years": "10+",
+                "text": "Years of Tech Innovation"
+              }
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "ABOUT OUR COMPANY —",
+              "title": "A Trusted Partner for",
+              "title_highlight": "IT Solutions",
+              "description": "ELVONIX is a leading technology company dedicated to delivering cutting-edge and reliable solutions that empower businesses to thrive in the modern world.",
+              "secondary_text": "We combine deep technical engineering with enterprise-grade standards to ensure your systems remain scalable, secure, and future-ready.",
+              "button_text": "Discover Our Services",
+              "button_href": "#services",
+              "badges": [
+                {
+                  "icon": "users",
+                  "text": "Expert Team",
+                  "description": "Dedicated engineers & cloud architects with deep domain mastery."
+                },
+                {
+                  "icon": "layers",
+                  "text": "Tailored Solutions",
+                  "description": "Custom enterprise workflows built specifically for your business."
+                },
+                {
+                  "icon": "handshake",
+                  "text": "Long-Term Support",
+                  "description": "24/7 proactive monitoring, SLAs, and continuous optimization."
+                }
+              ],
+              "experience_badge": {
+                "years": "15+",
+                "text": "Years Industry Excellence"
+              },
+              "stat_badge": {
+                "value": "98%",
+                "label": "Client Satisfaction Rate"
+              },
+              "image": "/img/about-team.webp"
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "— OUR SERVICES —",
+              "title": "Comprehensive",
+              "title_highlight": "IT Services",
+              "subtitle": "Innovative IT services designed to streamline operations, enhance security, and drive your business forward.",
+              "items": [
+                {
+                  "id": "srv-1",
+                  "number": "01",
+                  "tag": "Engineering",
+                  "title": "Custom Software Development",
+                  "description": "Scalable, reliable software built to drive your business goals.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-software.webp"
+                },
+                {
+                  "id": "srv-2",
+                  "number": "02",
+                  "tag": "Cloud",
+                  "title": "Cloud Solutions",
+                  "description": "Flexible cloud solutions designed to enhance agility and cost efficiency.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-cloud.webp"
+                },
+                {
+                  "id": "srv-3",
+                  "number": "03",
+                  "tag": "Infrastructure",
+                  "title": "IT Infrastructure",
+                  "description": "Robust, scalable IT architecture tailored for enterprise operations.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-infra.webp"
+                },
+                {
+                  "id": "srv-4",
+                  "number": "04",
+                  "tag": "Security",
+                  "title": "Cybersecurity Solutions",
+                  "description": "Comprehensive security protocols safeguarding mission-critical assets.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-cyber.webp"
+                },
+                {
+                  "id": "srv-5",
+                  "number": "05",
+                  "tag": "Strategy",
+                  "title": "IT Consulting",
+                  "description": "Strategic technology planning driving agility, growth and efficiency.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-consulting.webp"
+                },
+                {
+                  "id": "srv-6",
+                  "number": "06",
+                  "tag": "Operations",
+                  "title": "Managed IT Services",
+                  "description": "24/7 proactive management and technical support for uninterrupted flow.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-managed.webp"
+                },
+                {
+                  "id": "srv-7",
+                  "number": "07",
+                  "tag": "Architecture",
+                  "title": "System Integration",
+                  "description": "Connecting diverse enterprise systems for seamless data exchange.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-integration.webp"
+                },
+                {
+                  "id": "srv-8",
+                  "number": "08",
+                  "tag": "Data & AI",
+                  "title": "Data Management",
+                  "description": "Secure data pipelines, high availability storage and deep analytics.",
+                  "link_text": "Explore Solution",
+                  "image": "/img/service-data.webp"
+                }
+              ]
+            },
+            "why_choose_us": {
+              "id": "why-choose-us",
+              "eyebrow": "WHY CHOOSE US —",
+              "title": "Your Trusted",
+              "title_highlight": "IT Partner",
+              "description": "We combine deep technological expertise with a business-first mindset, ensuring that your organization stays ahead of market demands and operational bottlenecks.",
+              "image": "/img/why-choose-team.webp",
+              "trust_gauge": {
+                "percentage": 98,
+                "value": "98%",
+                "label": "Client Trust Rate"
+              },
+              "floating_stat": {
+                "value": "99.9%",
+                "label": "Reliability SLA"
+              },
+              "floating_badge": {
+                "title": "Top Rated IT Partner",
+                "subtitle": "Global Enterprise Delivery"
+              },
+              "guarantees": [
+                "Zero-Downtime Migration Guarantee",
+                "24/7 Dedicated Senior Engineering SLA",
+                "ISO 27001 Certified Security Standards",
+                "100% Transparent Milestone Billing"
+              ],
+              "items": [
+                {
+                  "id": "feat-1",
+                  "number": "01",
+                  "title": "Industry Expertise",
+                  "description": "Decades of specialized engineering experience across enterprise sectors.",
+                  "stat": "15+ Yrs Exp",
+                  "icon": "trophy"
+                },
+                {
+                  "id": "feat-2",
+                  "number": "02",
+                  "title": "Client-Centric Approach",
+                  "description": "Tailored solutions created specifically around your business goals.",
+                  "stat": "100% Focused",
+                  "icon": "handshake"
+                },
+                {
+                  "id": "feat-3",
+                  "number": "03",
+                  "title": "Reliable & Scalable",
+                  "description": "Architectures designed to grow dynamically with your business needs.",
+                  "stat": "500+ Deployments",
+                  "icon": "trending-up"
+                },
+                {
+                  "id": "feat-4",
+                  "number": "04",
+                  "title": "Innovation-Driven",
+                  "description": "Modern frameworks and future-proof design principles applied everywhere.",
+                  "stat": "24/7 Monitoring",
+                  "icon": "lightbulb"
+                }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "— TESTIMONIALS —",
+              "title": "People Who Already",
+              "title_highlight": "Trust Us",
+              "subtitle": "Trusted by technology directors and enterprise executives worldwide to build resilient, high-speed digital architectures.",
+              "summary": {
+                "rating": "4.9/5",
+                "total_reviews": "250+ Enterprise Clients",
+                "satisfaction_rate": "99.4%",
+                "badge_text": "Verified Client Reviews"
+              },
+              "items": [
+                {
+                  "id": "t-1",
+                  "name": "Daniel Carter",
+                  "role": "Operations Director",
+                  "company": "Nexus Logistics",
+                  "rating": 5,
+                  "quote": "ELVONIX completely overhauled our legacy logistics architecture with seamless API integration and zero downtime. Their technical proficiency and 24/7 responsiveness exceeded every corporate expectation.",
+                  "avatar": "/img/avatar-daniel.webp",
+                  "metric": "Zero Downtime",
+                  "project_type": "Cloud Architecture",
+                  "focus_label": "Focus:",
+                  "verified_label": "Verified"
+                },
+                {
+                  "id": "t-2",
+                  "name": "Emily Rogers",
+                  "role": "VP of Technology",
+                  "company": "Apex FinTech",
+                  "rating": 5,
+                  "quote": "The automated security hardening and hybrid cloud migration delivered by ELVONIX enabled our engineering teams to deploy 3x faster without compromising on SOC-2 compliance or operational security.",
+                  "avatar": "/img/avatar-emily.webp",
+                  "metric": "3x Deployment Velocity",
+                  "project_type": "FinTech Security",
+                  "focus_label": "Focus:",
+                  "verified_label": "Verified"
+                },
+                {
+                  "id": "t-3",
+                  "name": "Marcus Vance",
+                  "role": "Chief Information Officer",
+                  "company": "CloudScale Systems",
+                  "rating": 5,
+                  "quote": "Partnering with ELVONIX has been transformative for our enterprise scale. Their deep expertise in Kubernetes clustering and proactive system monitoring saved our team hundreds of engineering hours.",
+                  "avatar": "/img/avatar-marcus.webp",
+                  "metric": "+45% System Performance",
+                  "project_type": "DevOps Modernization",
+                  "focus_label": "Focus:",
+                  "verified_label": "Verified"
+                },
+                {
+                  "id": "t-4",
+                  "name": "Sophia Lin",
+                  "role": "Head of Engineering",
+                  "company": "CyberVault Solutions",
+                  "rating": 5,
+                  "quote": "ELVONIX is our most trusted technical partner. Their proactive cybersecurity audits and instant incident mitigation provide enterprise peace of mind across our distributed infrastructure.",
+                  "avatar": "/img/avatar-sophia.webp",
+                  "metric": "100% Threat Neutralization",
+                  "project_type": "Enterprise Security",
+                  "focus_label": "Focus:",
+                  "verified_label": "Verified"
+                },
+                {
+                  "id": "t-5",
+                  "name": "Alex Rivera",
+                  "role": "Head of Infrastructure",
+                  "company": "Vanguard Systems",
+                  "rating": 5,
+                  "quote": "The multi-region cloud resilience and automated failover designed by ELVONIX gave our global team unbroken business continuity during peak transaction windows.",
+                  "avatar": "/img/avatar-alex.webp",
+                  "metric": "99.99% Availability",
+                  "project_type": "Cloud Resilience",
+                  "focus_label": "Focus:",
+                  "verified_label": "Verified"
+                },
+                {
+                  "id": "t-6",
+                  "name": "Rachel Zhang",
+                  "role": "VP of Engineering",
+                  "company": "Synthetix AI",
+                  "rating": 5,
+                  "quote": "ELVONIX optimized our machine learning compute pipelines with high-throughput cloud networking. They delivered our AI infrastructure ahead of schedule and under budget.",
+                  "avatar": "/img/avatar-rachel.webp",
+                  "metric": "+60% Pipeline Speed",
+                  "project_type": "AI Infrastructure",
+                  "focus_label": "Focus:",
+                  "verified_label": "Verified"
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "CONTACT US —",
+              "title": "Get In Touch With",
+              "title_highlight": "Us",
+              "subtitle": "Have questions or want to discuss enterprise IT solutions? Our engineering architects are standing by.",
+              "channels": [
+                {
+                  "icon": "map-pin",
+                  "title": "Visit Headquarters",
+                  "value": "123 Education Lane, New York, NY 10001",
+                  "tag": "Global Tech Hub"
+                },
+                {
+                  "icon": "phone",
+                  "title": "24/7 Engineering Line",
+                  "value": "+100000000000",
+                  "href": "tel:+100000000000",
+                  "tag": "Direct Architect Routing"
+                },
+                {
+                  "icon": "mail",
+                  "title": "Official Inquiries",
+                  "value": "info@xyz.com",
+                  "href": "mailto:info@xyz.com",
+                  "tag": "< 2hr Guaranteed Reply"
+                }
+              ],
+              "form": {
+                "title": "Send Us a Message",
+                "subtitle": "Fill out the form below to connect directly with an IT solutions engineer.",
+                "ssl_badge": "256-bit SSL",
+                "first_name_placeholder": "First Name",
+                "last_name_placeholder": "Last Name",
+                "phone_placeholder": "Phone Number",
+                "subject_placeholder": "Select Service Required",
+                "message_placeholder": "Tell us about your project or technical challenge...",
+                "submit_button": "SUBMIT NOW >",
+                "success_title": "Message Received!",
+                "success_message": "Thank you for reaching out! A senior IT architect will contact you within 2 business hours.",
+                "sla_badge": "2-Hour Response SLA",
+                "nda_badge": "NDA Protected",
+                "spam_badge": "Zero Spam Guarantee",
+                "subject_options": [
+                  "Custom Software Development",
+                  "Cloud Solutions & Migration",
+                  "IT Infrastructure Modernization",
+                  "Cybersecurity & Threat Defense",
+                  "Managed Enterprise IT Services",
+                  "System Integration & APIs",
+                  "Other Technical Inquiries"
+                ]
+              },
+              "info": {
+                "card_title": "Contact Info",
+                "address_title": "Address",
+                "address": "123 Education Lane, New York, NY 10001",
+                "phone_title": "Phone",
+                "phone": "+100000000000",
+                "phone_href": "tel:+100000000000",
+                "email_title": "Email",
+                "email": "info@xyz.com",
+                "email_href": "mailto:info@xyz.com",
+                "hours_title": "Working Hours",
+                "hours": "Mon - Fri: 9:00 AM - 6:00 PM EST",
+                "security_badge": "ISO 27001 Certified & GDPR Compliant",
+                "map_embed_url": "https://maps.google.com/maps?q=123%20Education%20Lane%2C%20New%20York%2C%20NY%2010001&t=&z=14&ie=UTF8&iwloc=&output=embed",
+                "coordinates": "40.7128° N, 74.0060° W • New York Hub",
+                "directions_label": "Directions"
+              }
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "— FAQS —",
+              "title": "Frequently Asked",
+              "title_highlight": "Questions",
+              "subtitle": "Find answers to common questions about our services, support, and engagement model.",
+              "image": "/img/faq-analyst.webp",
+              "support_box": {
+                "title": "Still have questions?",
+                "subtitle": "Our senior engineering team is available 24/7 to discuss your enterprise requirements.",
+                "button_text": "Schedule a Call",
+                "button_href": "#contact"
+              },
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What IT services do you offer?",
+                  "answer": "We provide end-to-end IT services including custom software development, cloud migration and hosting, enterprise infrastructure management, proactive cybersecurity, 24/7 managed IT services, and strategic IT consulting."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How do you ensure data security?",
+                  "answer": "We employ multi-layered security architectures conforming to ISO 27001, end-to-end encryption, automated real-time threat detection, and continuous vulnerability audits to guarantee total protection."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Can you work with our existing systems?",
+                  "answer": "Yes. Our engineers specialize in legacy system modernization, API orchestration, and smooth hybrid integrations ensuring minimal disruption to your daily operations."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Do you provide ongoing support and maintenance?",
+                  "answer": "Absolutely. We offer 24/7/365 dedicated service level agreements (SLAs), preventative maintenance, automated backups, and instant tier-3 emergency response."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "How long does it take to complete a project?",
+                  "answer": "Timelines vary depending on project complexity. Standard cloud deployments and system audits typically take 2-4 weeks, while comprehensive enterprise software implementations range from 2-6 months with iterative bi-weekly milestones."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
