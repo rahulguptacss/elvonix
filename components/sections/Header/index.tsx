@@ -96,7 +96,7 @@ export default function Header({ data }: { data: HeaderData }) {
     <header className="fixed top-0 left-0 right-0 z-50 pointer-events-none py-2 sm:py-3.5 px-2.5 sm:px-6 lg:px-8 transition-all duration-300">
       {/* Floating Cyber Glass Capsule Navbar */}
       <div
-        className={`mx-auto max-w-7xl pointer-events-auto relative rounded-2xl sm:rounded-full px-3 sm:px-6 py-2 sm:py-3 transition-all duration-300 flex items-center justify-between border ${
+        className={`mx-auto max-w-7xl pointer-events-auto relative rounded-2xl sm:rounded-full px-3 sm:px-5 py-2 sm:py-2.5 transition-all duration-300 flex items-center justify-between gap-2 xl:gap-4 border ${
           scrolled
             ? 'bg-[#0a0e16]/95 backdrop-blur-2xl border-[#c8651b]/30 shadow-[0_12px_36px_rgba(0,0,0,0.55),0_0_20px_rgba(200,101,27,0.12)] ring-1 ring-white/10'
             : 'bg-[#0a0e16]/85 backdrop-blur-xl border-white/10 shadow-[0_10px_30px_rgba(0,0,0,0.4)]'
@@ -106,18 +106,18 @@ export default function Header({ data }: { data: HeaderData }) {
         <div className="absolute top-0 inset-x-8 sm:inset-x-20 h-[1.5px] bg-gradient-to-r from-transparent via-[#c8651b]/70 to-transparent pointer-events-none rounded-t-full" />
 
         {/* Left: Brand Logo & Status Indicator */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3 shrink-0">
           <a
             href="#home"
             onClick={(e) => {
               e.preventDefault();
               scrollTo('#home');
             }}
-            className="flex items-center gap-2 select-none"
+            className="flex items-center gap-2 select-none shrink-0"
             aria-label={data.logo_text}
           >
             {/* Logo has NO hover scale/transform effect */}
-            <div className="relative h-8 w-28 sm:h-10 sm:w-40">
+            <div className="relative h-8 w-28 sm:h-9 sm:w-32 xl:w-36 shrink-0">
               <Image
                 src="/logo/logo-w.png"
                 alt={data.logo_text}
@@ -130,7 +130,7 @@ export default function Header({ data }: { data: HeaderData }) {
 
           {/* Dynamic 24/7 Live Status Indicator Badge */}
           {data.status_badge && (
-            <div className="hidden 2xl:flex items-center gap-2 pl-4 border-l border-white/15">
+            <div className="hidden 2xl:flex items-center gap-2 pl-3 border-l border-white/15 whitespace-nowrap shrink-0">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
@@ -142,9 +142,9 @@ export default function Header({ data }: { data: HeaderData }) {
           )}
         </div>
 
-        {/* Center: Frosted Capsule Pill Navigation Dock */}
+        {/* Center: Frosted Capsule Pill Navigation Dock (Single-Line Nav Items) */}
         {data.links && data.links.length > 0 && (
-          <nav className="hidden lg:flex items-center gap-1 rounded-full bg-white/[0.04] p-1 border border-white/10 shadow-inner">
+          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 rounded-full bg-white/[0.04] p-1 border border-white/10 shadow-inner shrink-0">
             {data.links.map((link) => {
               const isActive = active === link.href;
               return (
@@ -155,7 +155,7 @@ export default function Header({ data }: { data: HeaderData }) {
                     e.preventDefault();
                     scrollTo(link.href);
                   }}
-                  className={`relative px-3 xl:px-3.5 py-1.5 xl:py-2 text-xs xl:text-sm font-medium transition-all duration-200 rounded-full select-none ${
+                  className={`relative px-2.5 xl:px-3 py-1.5 text-xs xl:text-[13px] font-medium transition-all duration-200 rounded-full select-none whitespace-nowrap shrink-0 ${
                     isActive
                       ? 'text-white font-semibold'
                       : 'text-gray-300 hover:text-white hover:bg-white/5'
@@ -168,7 +168,7 @@ export default function Header({ data }: { data: HeaderData }) {
                       transition={{ type: 'spring', stiffness: 380, damping: 28 }}
                     />
                   )}
-                  <span className="relative z-10">{link.name}</span>
+                  <span className="relative z-10 whitespace-nowrap">{link.name}</span>
                 </a>
               );
             })}
@@ -176,14 +176,14 @@ export default function Header({ data }: { data: HeaderData }) {
         )}
 
         {/* Right: Phone Hotline & Premium CTA Button */}
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-2 xl:gap-2.5 shrink-0">
           {/* Quick Phone Hotline Pill */}
           {data.phone && (
             <a
               href={data.phone_href}
-              className="hidden xl:flex items-center gap-2 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 px-3.5 py-1.5 text-xs font-semibold text-gray-300 hover:text-white transition group shadow-sm"
+              className="hidden xl:flex items-center gap-2 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 px-3 py-1.5 text-xs font-semibold text-gray-300 hover:text-white transition group shadow-sm whitespace-nowrap shrink-0"
             >
-              <div className="flex h-5 w-5 items-center justify-center rounded-full bg-[#c8651b]/20 text-[#c8651b] group-hover:bg-[#c8651b] group-hover:text-white transition-colors">
+              <div className="flex h-5 w-5 items-center justify-center rounded-full bg-[#c8651b]/20 text-[#c8651b] group-hover:bg-[#c8651b] group-hover:text-white transition-colors shrink-0">
                 <PhoneCall className="h-3 w-3" />
               </div>
               <span className="tracking-wide">{data.phone}</span>
@@ -197,7 +197,7 @@ export default function Header({ data }: { data: HeaderData }) {
               e.preventDefault();
               scrollTo(data.button_href);
             }}
-            className="group relative inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-[#c8651b] via-[#ea580c] to-[#c8651b] bg-[length:200%_auto] px-3 py-1.5 sm:px-5 sm:py-2.5 text-[11px] sm:text-sm font-bold text-white shadow-md shadow-[#c8651b]/30 hover:shadow-lg hover:shadow-[#c8651b]/50 hover:bg-[right_center] transition-all duration-300 active:scale-95 whitespace-nowrap"
+            className="group relative inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-[#c8651b] via-[#ea580c] to-[#c8651b] bg-[length:200%_auto] px-3 py-1.5 sm:px-4 sm:py-2 text-[11px] sm:text-xs xl:text-sm font-bold text-white shadow-md shadow-[#c8651b]/30 hover:shadow-lg hover:shadow-[#c8651b]/50 hover:bg-[right_center] transition-all duration-300 active:scale-95 whitespace-nowrap shrink-0"
           >
             <span>{data.button_text}</span>
             <ArrowRight className="h-3 w-3 sm:h-3.5 sm:w-3.5 transition-transform duration-200 group-hover:translate-x-1 shrink-0" />

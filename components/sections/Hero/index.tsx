@@ -168,13 +168,13 @@ export default function Hero({ data }: { data: HeroSectionData }) {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="lg:col-span-5 flex justify-center lg:justify-end mt-4 sm:mt-6 lg:mt-0 px-2 sm:px-0"
           >
-            <div className="relative w-full max-w-[320px] sm:max-w-[420px] xl:max-w-[490px]">
-              {/* Signature Amber L-Brackets */}
-              <div className="absolute -top-2.5 -left-2.5 sm:-top-3.5 sm:-left-3.5 h-12 w-12 sm:h-16 sm:w-16 border-t-[3px] sm:border-t-[4px] border-l-[3px] sm:border-l-[4px] border-[#c8651b] rounded-tl-xl sm:rounded-tl-2xl pointer-events-none z-20 shadow-[-2px_-2px_12px_rgba(200,101,27,0.3)]" />
-              <div className="absolute -bottom-2.5 -right-2.5 sm:-bottom-3.5 sm:-right-3.5 h-12 w-12 sm:h-16 sm:w-16 border-b-[3px] sm:border-b-[4px] border-r-[3px] sm:border-r-[4px] border-[#c8651b] rounded-br-xl sm:rounded-br-2xl pointer-events-none z-20 shadow-[2px_2px_12px_rgba(200,101,27,0.3)]" />
+            <div className="relative w-full max-w-[340px] sm:max-w-[440px] xl:max-w-[510px] p-3 sm:p-4">
+              {/* Clean Outer Corner Accents (outside image, zero shadow bleed) */}
+              <div className="pointer-events-none absolute top-0 left-0 h-12 w-12 sm:h-16 sm:w-16 border-t-[3px] sm:border-t-[3.5px] border-l-[3px] sm:border-l-[3.5px] border-[#c8651b] rounded-tl-2xl sm:rounded-tl-3xl" />
+              <div className="pointer-events-none absolute bottom-0 right-0 h-12 w-12 sm:h-16 sm:w-16 border-b-[3px] sm:border-b-[3.5px] border-r-[3px] sm:border-r-[3.5px] border-[#c8651b] rounded-br-2xl sm:rounded-br-3xl" />
 
-              {/* Main Image Frame with Ambient Glow */}
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden rounded-xl sm:rounded-2xl border border-white/15 bg-[#0a0e16] shadow-2xl shadow-black/80 group">
+              {/* Main Image Frame with Clean Shadow */}
+              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden rounded-xl sm:rounded-2xl border border-white/15 bg-[#0a0e16] shadow-[0_16px_40px_rgba(0,0,0,0.65)] group">
                 <Image
                   src={data.image}
                   alt={`${data.title_start} ${data.title_highlight}`}
@@ -192,7 +192,7 @@ export default function Hero({ data }: { data: HeroSectionData }) {
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.4 }}
-                  className="absolute -top-3 sm:-top-5 -right-2 sm:-right-5 z-20 flex items-center gap-2 sm:gap-3 rounded-xl sm:rounded-2xl bg-[#0a0e16]/90 backdrop-blur-xl border border-white/15 px-2.5 py-1.5 sm:px-4 sm:py-3 shadow-xl"
+                  className="absolute -top-1 sm:-top-2 right-0 sm:-right-2 z-20 flex items-center gap-2 sm:gap-3 rounded-xl sm:rounded-2xl bg-[#0a0e16]/90 backdrop-blur-xl border border-white/15 px-2.5 py-1.5 sm:px-4 sm:py-2.5 shadow-xl"
                 >
                   <div className="flex h-7 w-7 sm:h-9 sm:w-9 items-center justify-center rounded-lg sm:rounded-xl bg-[#c8651b]/20 text-[#f59e0b] border border-[#c8651b]/30">
                     <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5" />
@@ -214,7 +214,7 @@ export default function Hero({ data }: { data: HeroSectionData }) {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.5 }}
-                  className="absolute -bottom-3 sm:-bottom-5 -left-2 sm:-left-5 z-20 flex items-center gap-2 sm:gap-3 rounded-xl sm:rounded-2xl bg-[#0a0e16]/90 backdrop-blur-xl border border-[#c8651b]/30 px-2.5 py-1.5 sm:px-4 sm:py-3 shadow-2xl ring-1 ring-white/10"
+                  className="absolute -bottom-1 sm:-bottom-2 left-0 sm:-left-2 z-20 flex items-center gap-2 sm:gap-3 rounded-xl sm:rounded-2xl bg-[#0a0e16]/90 backdrop-blur-xl border border-[#c8651b]/30 px-2.5 py-1.5 sm:px-4 sm:py-2.5 shadow-xl ring-1 ring-white/10"
                 >
                   <div className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-lg sm:rounded-xl bg-gradient-to-br from-[#c8651b] to-[#ea580c] text-white shadow-md shadow-[#c8651b]/40">
                     <Award className="h-4 w-4 sm:h-5 sm:w-5" />

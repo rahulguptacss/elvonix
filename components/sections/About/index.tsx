@@ -122,13 +122,13 @@ export default function About({ data }: { data: AboutSectionData }) {
             transition={{ duration: 0.55, delay: 0.15 }}
             className="lg:col-span-5 flex justify-center lg:justify-end"
           >
-            <div className="relative w-full max-w-[490px]">
-              {/* Signature Amber L-Brackets */}
-              <div className="absolute -top-3.5 -left-3.5 h-16 w-16 border-t-[4px] border-l-[4px] border-[#c8651b] rounded-tl-2xl pointer-events-none z-20 shadow-[-2px_-2px_12px_rgba(200,101,27,0.3)]" />
-              <div className="absolute -bottom-3.5 -right-3.5 h-16 w-16 border-b-[4px] border-r-[4px] border-[#c8651b] rounded-br-2xl pointer-events-none z-20 shadow-[2px_2px_12px_rgba(200,101,27,0.3)]" />
+            <div className="relative w-full max-w-[510px] p-3 sm:p-4">
+              {/* Clean Outer Corner Accents (outside image, zero shadow overlap) */}
+              <div className="pointer-events-none absolute top-0 left-0 h-14 w-14 sm:h-16 sm:w-16 border-t-[3.5px] border-l-[3.5px] border-[#c8651b] rounded-tl-2xl sm:rounded-tl-3xl" />
+              <div className="pointer-events-none absolute bottom-0 right-0 h-14 w-14 sm:h-16 sm:w-16 border-b-[3.5px] border-r-[3.5px] border-[#c8651b] rounded-br-2xl sm:rounded-br-3xl" />
 
               {/* Main HD Image Frame */}
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden rounded-2xl bg-white shadow-2xl border border-gray-200/90 group">
+              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden rounded-xl sm:rounded-2xl bg-white shadow-[0_14px_34px_rgba(15,23,42,0.12)] border border-gray-200/90 group">
                 <Image
                   src={data.image}
                   alt={`${data.title} ${data.title_highlight}`}
@@ -136,12 +136,12 @@ export default function About({ data }: { data: AboutSectionData }) {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 {/* Subtle soft vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
               </div>
 
               {/* Floating Glass Badge (Top Right) */}
               {data.experience_badge && (
-                <div className="absolute -top-4 -right-3 sm:-right-4 z-20 flex items-center gap-2.5 rounded-2xl bg-white/95 backdrop-blur-md border border-gray-200/90 px-4 py-2.5 shadow-xl">
+                <div className="absolute top-0 right-0 sm:-top-1 sm:-right-1 z-20 flex items-center gap-2.5 rounded-2xl bg-white/95 backdrop-blur-md border border-gray-200/90 px-3.5 py-2 sm:px-4 sm:py-2.5 shadow-lg">
                   <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-[#c8651b] to-[#ea580c] text-white shadow-sm">
                     <Award className="h-4 w-4" />
                   </div>
@@ -158,7 +158,7 @@ export default function About({ data }: { data: AboutSectionData }) {
 
               {/* Floating Glass Stat Badge (Bottom Left) */}
               {data.stat_badge && (
-                <div className="absolute -bottom-4 -left-3 sm:-left-4 z-20 flex items-center gap-2.5 rounded-2xl bg-[#0c1017]/95 backdrop-blur-md border border-white/10 px-4 py-2.5 shadow-2xl text-white">
+                <div className="absolute bottom-0 left-0 sm:-bottom-1 sm:-left-1 z-20 flex items-center gap-2.5 rounded-2xl bg-[#0c1017]/95 backdrop-blur-md border border-white/10 px-3.5 py-2 sm:px-4 sm:py-2.5 shadow-xl text-white">
                   <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#c8651b]/20 text-[#f59e0b] border border-[#c8651b]/30">
                     <CheckCircle2 className="h-4 w-4" />
                   </div>

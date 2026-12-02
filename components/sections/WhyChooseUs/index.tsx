@@ -63,13 +63,13 @@ export default function WhyChooseUs({ data }: { data: WhyChooseUsSectionData }) 
             transition={{ duration: 0.55 }}
             className="lg:col-span-5 flex justify-center"
           >
-            <div className="relative w-full max-w-[500px]">
-              {/* Signature Amber L-Brackets with Glow Shadow */}
-              <div className="absolute -top-3.5 -left-3.5 h-16 w-16 border-t-[4px] border-l-[4px] border-[#c8651b] rounded-tl-2xl pointer-events-none z-20 shadow-[-2px_-2px_12px_rgba(200,101,27,0.35)]" />
-              <div className="absolute -bottom-3.5 -right-3.5 h-16 w-16 border-b-[4px] border-r-[4px] border-[#c8651b] rounded-br-2xl pointer-events-none z-20 shadow-[2px_2px_12px_rgba(200,101,27,0.35)]" />
+            <div className="relative w-full max-w-[520px] p-3 sm:p-4">
+              {/* Clean Outer Corner Accents (outside image, zero shadow overlap) */}
+              <div className="pointer-events-none absolute top-0 left-0 h-14 w-14 sm:h-16 sm:w-16 border-t-[3.5px] border-l-[3.5px] border-[#c8651b] rounded-tl-2xl sm:rounded-tl-3xl" />
+              <div className="pointer-events-none absolute bottom-0 right-0 h-14 w-14 sm:h-16 sm:w-16 border-b-[3.5px] border-r-[3.5px] border-[#c8651b] rounded-br-2xl sm:rounded-br-3xl" />
 
               {/* Main HD Image Frame */}
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden rounded-2xl bg-gray-950 shadow-2xl border border-gray-200/90 group">
+              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden rounded-xl sm:rounded-2xl bg-gray-950 shadow-[0_14px_34px_rgba(15,23,42,0.16)] border border-gray-200/90 group">
                 <Image
                   src={data.image}
                   alt={`${data.title} ${data.title_highlight}`}
@@ -78,12 +78,12 @@ export default function WhyChooseUs({ data }: { data: WhyChooseUsSectionData }) 
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 {/* Subtle Cinematic Vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent pointer-events-none" />
               </div>
 
               {/* Floating Top-Right Glass Badge with Live Beacon */}
               {data.floating_badge && (
-                <div className="absolute -top-4 -right-3 sm:-right-4 z-20 flex items-center gap-2.5 rounded-2xl bg-white/95 backdrop-blur-md border border-gray-200/90 px-3.5 py-2.5 shadow-xl">
+                <div className="absolute top-0 right-0 sm:-top-1 sm:-right-1 z-20 flex items-center gap-2.5 rounded-2xl bg-white/95 backdrop-blur-md border border-gray-200/90 px-3 py-2 sm:px-3.5 sm:py-2.5 shadow-lg">
                   <div className="relative flex h-8 w-8 items-center justify-center rounded-xl bg-[#c8651b]/10 text-[#c8651b] border border-[#c8651b]/20">
                     <ShieldCheck className="h-4 w-4" />
                     <span className="absolute -top-1 -right-1 flex h-2.5 w-2.5">
@@ -104,7 +104,7 @@ export default function WhyChooseUs({ data }: { data: WhyChooseUsSectionData }) 
 
               {/* Floating Bottom-Left Glass Card with Circular SVG Trust Gauge */}
               {data.trust_gauge && (
-                <div className="absolute -bottom-5 -left-3 sm:-left-5 z-20 flex items-center gap-3.5 rounded-2xl bg-[#0c1017]/95 backdrop-blur-md border border-white/15 p-3.5 sm:p-4 shadow-2xl text-white">
+                <div className="absolute bottom-0 left-0 sm:-bottom-1 sm:-left-2 z-20 flex items-center gap-3 rounded-2xl bg-[#0c1017]/95 backdrop-blur-md border border-white/15 p-3 sm:p-3.5 shadow-xl text-white">
                   {/* SVG Radial Gauge */}
                   <div className="relative flex items-center justify-center">
                     <svg className="h-13 w-13 -rotate-90 transform" viewBox="0 0 54 54">

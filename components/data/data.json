@@ -93,22 +93,22 @@
       "socials": [
         {
           "name": "LinkedIn",
-          "href": "#",
+          "href": "https://www.linkedin.com",
           "icon": "linkedin"
         },
         {
           "name": "Twitter",
-          "href": "#",
+          "href": "https://x.com",
           "icon": "twitter"
         },
         {
           "name": "Facebook",
-          "href": "#",
+          "href": "https://www.facebook.com",
           "icon": "facebook"
         },
         {
           "name": "Instagram",
-          "href": "#",
+          "href": "https://www.instagram.com",
           "icon": "instagram"
         }
       ],
@@ -152,12 +152,12 @@
                   "component": "Testimonials"
                 },
                 {
-                  "key": "ContactSection",
-                  "component": "Contact"
-                },
-                {
                   "key": "FaqSection",
                   "component": "Faq"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
                 }
               ]
             }

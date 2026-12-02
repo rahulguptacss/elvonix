@@ -59,16 +59,11 @@ export default function Services({ data }: { data: ServicesSectionData }) {
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: index * 0.05 }}
                 onClick={scrollToContact}
-                className="relative group flex flex-col rounded-2xl bg-white border border-gray-200/90 p-4 sm:p-5 shadow-sm hover:shadow-xl hover:border-[#c8651b]/45 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer"
+                className="relative group flex flex-col rounded-2xl bg-white border border-gray-200/90 p-4 sm:p-5 shadow-sm hover:shadow-xl hover:border-[#c8651b]/45 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer overflow-hidden"
               >
-                {/* Signature Amber L-bracket on Card 1 (top-left) */}
-                {isFirst && (
-                  <div className="absolute -top-3 -left-3 h-12 w-12 border-t-[3.5px] border-l-[3.5px] border-[#c8651b] rounded-tl-xl pointer-events-none z-20 shadow-[-2px_-2px_10px_rgba(200,101,27,0.3)]" />
-                )}
-
-                {/* Signature Amber L-bracket on Card 8 (bottom-right) */}
-                {isLast && (
-                  <div className="absolute -bottom-3 -right-3 h-12 w-12 border-b-[3.5px] border-r-[3.5px] border-[#c8651b] rounded-br-xl pointer-events-none z-20 shadow-[2px_2px_10px_rgba(200,101,27,0.3)]" />
+                {/* Clean Top Accent Highlight */}
+                {(isFirst || isLast) && (
+                  <div className="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#c8651b] to-[#ea580c]" />
                 )}
 
                 {/* Card Thumbnail Image Container with Badges */}

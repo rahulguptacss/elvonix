@@ -165,14 +165,14 @@ export default function Testimonials({ data }: { data: TestimonialsSectionData }
 
         {/* Carousel Container with Side Arrows */}
         <div className="relative">
-          {/* Previous Arrow Button (Left of cards) */}
+          {/* Previous Arrow Button (Left of cards) - Consistent styling */}
           {canSlide && (
             <motion.button
               whileTap={{ scale: 0.9 }}
               type="button"
               onClick={prev}
               aria-label="Previous testimonial"
-              className="absolute -left-2 sm:-left-5 lg:-left-6 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-white/95 backdrop-blur-md border border-gray-200 text-gray-800 hover:border-[#c8651b] hover:text-[#c8651b] hover:scale-105 transition-all shadow-sm active:scale-95"
+              className="absolute -left-2 sm:-left-5 lg:-left-6 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-white/95 backdrop-blur-md border border-gray-200 text-gray-800 hover:bg-[#c8651b] hover:border-[#c8651b] hover:text-white hover:scale-105 transition-all shadow-md active:scale-95 cursor-pointer"
             >
               <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
             </motion.button>
@@ -195,10 +195,6 @@ export default function Testimonials({ data }: { data: TestimonialsSectionData }
               }}
             >
               {items.map((item, idx) => {
-                // Signature Amber L-Bracket for first and third cards in row
-                const isFirst = idx === 0;
-                const isThird = idx === 2;
-
                 return (
                   <div
                     key={item.id || idx}
@@ -206,20 +202,10 @@ export default function Testimonials({ data }: { data: TestimonialsSectionData }
                   >
                     <motion.div
                       whileHover={{ y: -6, transition: { duration: 0.25 } }}
-                      className="relative flex flex-col justify-between w-full rounded-3xl bg-[#fafaf8] border border-gray-200/90 hover:bg-white hover:border-[#c8651b]/45 p-6 sm:p-7 shadow-none hover:shadow-none transition-all duration-300 group overflow-hidden"
+                      className="relative flex flex-col justify-between w-full rounded-3xl bg-[#fafaf8] border border-gray-200/90 hover:bg-white hover:border-[#c8651b]/45 p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 group overflow-hidden"
                     >
                       {/* Ambient Watermark Quote Mark */}
                       <Quote className="absolute -bottom-6 -right-6 h-28 w-28 text-gray-200/40 pointer-events-none group-hover:text-[#c8651b]/10 group-hover:scale-105 transition-all duration-500" />
-
-                      {/* Signature Amber L-Bracket on First Card (top-left) */}
-                      {isFirst && (
-                        <div className="absolute -top-3.5 -left-3.5 h-14 w-14 border-t-[4px] border-l-[4px] border-[#c8651b] rounded-tl-2xl pointer-events-none z-20 shadow-[-2px_-2px_12px_rgba(200,101,27,0.35)]" />
-                      )}
-
-                      {/* Signature Amber L-Bracket on Third Card (bottom-right) */}
-                      {isThird && (
-                        <div className="absolute -bottom-3.5 -right-3.5 h-14 w-14 border-b-[4px] border-r-[4px] border-[#c8651b] rounded-br-2xl pointer-events-none z-20 shadow-[2px_2px_12px_rgba(200,101,27,0.35)]" />
-                      )}
 
                       <div className="relative z-10">
                         {/* Top Bar: Avatar, Info & Stars */}
@@ -286,14 +272,14 @@ export default function Testimonials({ data }: { data: TestimonialsSectionData }
             </motion.div>
           </div>
 
-          {/* Next Arrow Button (Right of cards) */}
+          {/* Next Arrow Button (Right of cards) - Consistent styling */}
           {canSlide && (
             <motion.button
               whileTap={{ scale: 0.9 }}
               type="button"
               onClick={next}
               aria-label="Next testimonial"
-              className="absolute -right-2 sm:-right-5 lg:-right-6 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-gradient-to-r from-[#c8651b] to-[#ea580c] text-white hover:from-[#b45309] hover:to-[#c8651b] hover:scale-105 transition-all shadow-md active:scale-95"
+              className="absolute -right-2 sm:-right-5 lg:-right-6 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-white/95 backdrop-blur-md border border-gray-200 text-gray-800 hover:bg-[#c8651b] hover:border-[#c8651b] hover:text-white hover:scale-105 transition-all shadow-md active:scale-95 cursor-pointer"
             >
               <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
             </motion.button>
@@ -319,11 +305,10 @@ export default function Testimonials({ data }: { data: TestimonialsSectionData }
                       className="group p-1 focus:outline-none"
                     >
                       <span
-                        className={`block h-2 rounded-full transition-all duration-300 ${
-                          isActive
+                        className={`block h-2 rounded-full transition-all duration-300 ${isActive
                             ? 'w-7 bg-gradient-to-r from-[#c8651b] via-[#ea580c] to-[#c8651b] shadow-xs shadow-[#c8651b]/50'
                             : 'w-2 bg-gray-300 group-hover:bg-gray-400 group-hover:w-3.5'
-                        }`}
+                          }`}
                       />
                     </button>
                   );

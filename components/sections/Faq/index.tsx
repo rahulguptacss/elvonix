@@ -59,13 +59,13 @@ export default function Faq({ data }: { data: FaqSectionData }) {
             transition={{ duration: 0.55 }}
             className="lg:col-span-5 flex justify-center"
           >
-            <div className="relative w-full max-w-[440px]">
-              {/* Signature Amber L-Brackets */}
-              <div className="absolute -top-3.5 -left-3.5 h-16 w-16 border-t-[4px] border-l-[4px] border-[#c8651b] rounded-tl-2xl pointer-events-none z-20 shadow-[-2px_-2px_12px_rgba(200,101,27,0.3)]" />
-              <div className="absolute -bottom-3.5 -right-3.5 h-16 w-16 border-b-[4px] border-r-[4px] border-[#c8651b] rounded-br-2xl pointer-events-none z-20 shadow-[2px_2px_12px_rgba(200,101,27,0.3)]" />
+            <div className="relative w-full max-w-[460px] p-3 sm:p-4">
+              {/* Clean Outer Corner Accents (outside image, zero shadow overlap) */}
+              <div className="pointer-events-none absolute top-0 left-0 h-14 w-14 sm:h-16 sm:w-16 border-t-[3.5px] border-l-[3.5px] border-[#c8651b] rounded-tl-2xl sm:rounded-tl-3xl" />
+              <div className="pointer-events-none absolute bottom-0 right-0 h-14 w-14 sm:h-16 sm:w-16 border-b-[3.5px] border-r-[3.5px] border-[#c8651b] rounded-br-2xl sm:rounded-br-3xl" />
 
               {/* Main HD Image Frame */}
-              <div className="relative aspect-[4/5] sm:aspect-[4/4.8] w-full overflow-hidden rounded-2xl bg-white shadow-2xl border border-gray-200/90 group">
+              <div className="relative aspect-[4/5] sm:aspect-[4/4.8] w-full overflow-hidden rounded-xl sm:rounded-2xl bg-white shadow-[0_14px_34px_rgba(15,23,42,0.12)] border border-gray-200/90 group">
                 <Image
                   src={data.image}
                   alt={`${data.title} ${data.title_highlight}`}
@@ -74,12 +74,12 @@ export default function Faq({ data }: { data: FaqSectionData }) {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 {/* Subtle bottom vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
               </div>
 
-              {/* Floating Question Badge */}
-              <div className="absolute -bottom-5 -left-4 z-20 flex h-16 w-16 items-center justify-center rounded-2xl bg-white shadow-2xl border border-gray-100 ring-2 ring-[#c8651b]/20">
-                <span className="text-3xl font-black text-[#c8651b]">?</span>
+              {/* Floating Question Badge - Safely inside mobile container bounds */}
+              <div className="absolute bottom-0 left-0 sm:-bottom-1 sm:-left-1 z-20 flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl sm:rounded-2xl bg-white shadow-xl border border-gray-100 ring-2 ring-[#c8651b]/20">
+                <span className="text-2xl sm:text-3xl font-black text-[#c8651b]">?</span>
               </div>
             </div>
           </motion.div>
